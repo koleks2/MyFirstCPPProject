@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="MyFirstCPPProject.vcxproj" />
+  <Project Path="MyFirstCPPProject.vcxproj" Id="a46d2773-29f5-4ba9-b42e-a10ef37bbe2b" />
 </Solution>
